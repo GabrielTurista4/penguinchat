@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Penguin Chat</title>
+  <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
+  <style>
+    html, body {
+      margin: 0;
+      height: 100%;
+    }
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #FFF;
+    }
+  </style>
+</head>
+<body>
+  <div id="container"></div>
+
+  <script>
+    window.addEventListener("load", () => {
+      const ruffle = window.RufflePlayer.newest();
+      const player = ruffle.createPlayer();
+      player.style.width = "600px";
+      player.style.height = "400px";
+      document.getElementById("container").appendChild(player);
+      player.load("Penguin Chat.swf");
+    });
+  </script>
+</body>
+</html>
